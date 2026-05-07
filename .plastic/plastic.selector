@@ -1,0 +1,4 @@
+repository "2dgame@tj_txsu@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
